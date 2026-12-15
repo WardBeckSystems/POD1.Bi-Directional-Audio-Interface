@@ -9,4 +9,4 @@ _PODS POD-1 Bi-directional Audio Interface by Ward-Beck_
 - Condition: --not specified
 - Link: https://www.ebay.com/itm/116816495335
 
-![POD-1 - PODS Bi-directional Audio Interface - 116816495335 - 01.jpg](<POD-1 - PODS Bi-directional Audio Interface - 116816495335 - 01.jpg>)
+![POD-1 - PODS Bi-directional Audio Interface - 116816495335 - 01.jpg](<116816495335 - 01.jpg>)
